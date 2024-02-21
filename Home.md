@@ -1,7 +1,7 @@
 # ✈️ 여행, 여정 공유 플랫폼 WePlanPlans
 <div align="center">
 
-<img width="1200" alt="Screenshot 2024-01-25 at 15 07 35" src="https://github.com/FinalDoubleTen/TenTenSTOMP/assets/95599193/25ecdd9c-c19f-4f34-b278-66d72de5baa8">
+<img width="1200" alt="Screenshot 2024-01-25 at 15 07 35" src="https://github.com/WePlanPlans/WPP_STOMP/assets/95599193/e0625410-3a3e-4d82-bfc1-b6d6f506faa4">
 </div>
 
 
