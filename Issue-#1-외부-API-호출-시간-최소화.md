@@ -1,7 +1,7 @@
 # 문제 상황
 
 <div align="center">
-<img src="https://github.com/WePlanPlans/WPP_STOMP/assets/95599193/eadda4a9-fa82-4420-8811-fa67412a37e2" alt="image" width ="300" height="600" />
+<img src="https://github.com/WePlanPlans/WPP_STOMP/assets/95599193/eadda4a9-fa82-4420-8811-fa67412a37e2" alt="image" width ="300"/>
 </div>
 
 - 비용 정보는 네이버 지도, odsay 같은 외부 API를 사용해서 받아오는 정보입니다.
